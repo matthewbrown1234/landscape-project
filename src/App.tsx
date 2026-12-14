@@ -113,16 +113,18 @@ function App() {
               <g fill={"#bda7ee"}>
                 {/* 10" tall */}
                 {/*https://www.highcountrygardens.com/product/perennial-plants/nepeta-little-trudy-catmint*/}
-                <Circle cx={150} cy={95 + 267} d={convertFeetToPixels(1.33)} label={"Catmint"}/>
+                {/* <Circle cx={150} cy={95 + 267} d={convertFeetToPixels(1.33)} label={"Catmint"}/>
                 <Circle cx={190} cy={95 + 267} d={convertFeetToPixels(1.33)} label={"Catmint"}/>
                 <Circle cx={230} cy={95 + 267} d={convertFeetToPixels(1.33)} label={"Catmint"}/>
                 <Circle cx={270} cy={95 + 267} d={convertFeetToPixels(1.33)} label={"Catmint"}/>
-                <Circle cx={310} cy={95 + 267} d={convertFeetToPixels(1.33)} label={"Catmint"}/>
-                <Circle cx={150} cy={595 + 267} d={convertFeetToPixels(1.33)} label={"Catmint"}/>
-                <Circle cx={190} cy={595 + 267} d={convertFeetToPixels(1.33)} label={"Catmint"}/>
-                <Circle cx={230} cy={595 + 267} d={convertFeetToPixels(1.33)} label={"Catmint"}/>
-                <Circle cx={270} cy={595 + 267} d={convertFeetToPixels(1.33)} label={"Catmint"}/>
-                <Circle cx={310} cy={595 + 267} d={convertFeetToPixels(1.33)} label={"Catmint"}/>
+                <Circle cx={310} cy={95 + 267} d={convertFeetToPixels(1.33)} label={"Catmint"}/> */}
+                <Circle cx={160} cy={595 + 267} d={convertFeetToPixels(1.5)} label={"Catmint"}/>
+                <Circle cx={200} cy={595 + 267} d={convertFeetToPixels(1.5)} label={"Catmint"}/>
+                <Circle cx={240} cy={595 + 267} d={convertFeetToPixels(1.5)} label={"Catmint"}/>
+                <Circle cx={280} cy={595 + 267} d={convertFeetToPixels(1.5)} label={"Catmint"}/>
+                <Circle cx={320} cy={595 + 267} d={convertFeetToPixels(1.5)} label={"Catmint"}/>
+                <Circle cx={360} cy={595 + 267} d={convertFeetToPixels(1.5)} label={"Catmint"}/>
+
               </g>
 
               <g fill={"#fde933"}>
@@ -131,12 +133,12 @@ function App() {
                 {/*<Circle cx={175} cy={310 + 267} d={convertFeetToPixels(2)} label={"Yarrow"}/>*/}
                 {/*<Circle cx={175} cy={350 + 267} d={convertFeetToPixels(2)} label={"Yarrow"}/>*/}
                 {/*<Circle cx={130} cy={340 + 267} d={convertFeetToPixels(2)} label={"Yarrow"}/>*/}
-                <Circle cx={380} cy={210 + 267} d={convertFeetToPixels(2)} label={"Yarrow"}/>
+                {/* <Circle cx={380} cy={210 + 267} d={convertFeetToPixels(2)} label={"Yarrow"}/>
                 <Circle cx={340} cy={220 + 267} d={convertFeetToPixels(2)} label={"Yarrow"}/>
                 <Circle cx={380} cy={260 + 267} d={convertFeetToPixels(2)} label={"Yarrow"}/>
                 <Circle cx={380} cy={415 + 267} d={convertFeetToPixels(2)} label={"Yarrow"}/>
                 <Circle cx={340} cy={435 + 267} d={convertFeetToPixels(2)} label={"Yarrow"}/>
-                <Circle cx={380} cy={470 + 267} d={convertFeetToPixels(2)} label={"Yarrow"}/>
+                <Circle cx={380} cy={470 + 267} d={convertFeetToPixels(2)} label={"Yarrow"}/> */}
               </g>
 
               {/*<g fill={"#6a454a"}>*/}
@@ -156,14 +158,14 @@ function App() {
 
 
               <g fill={"#aeb429"}>
-              {/*  /!*https://www.highcountrygardens.com/product/perennial-plants/solidago-sphacelata-golden-fleece*!/*/}
-              {/*  <Circle cx={190} cy={520 + 267} d={convertFeetToPixels(2)} label={"Goldenrod"}/>*/}
-                <Circle cx={130} cy={490 + 267} d={convertFeetToPixels(2)} label={"Goldenrod"}/>
-                <Circle cx={180} cy={490 + 267} d={convertFeetToPixels(2)} label={"Goldenrod"}/>
-                <Circle cx={130} cy={540 + 267} d={convertFeetToPixels(2)} label={"Goldenrod"}/>
-                <Circle cx={130} cy={150 + 267} d={convertFeetToPixels(2)} label={"Goldenrod"}/>
-                <Circle cx={130} cy={190 + 267} d={convertFeetToPixels(2)} label={"Goldenrod"}/>
-                <Circle cx={180} cy={190 + 267} d={convertFeetToPixels(2)} label={"Goldenrod"}/>
+                <Circle cx={130} cy={490 + 267} d={convertFeetToPixels(1.75)} label={"mountain gold"}/>
+                {/* <Circle cx={180} cy={490 + 267} d={convertFeetToPixels(1.75)} label={"mountain gold"}/> */}
+                <Circle cx={130} cy={540 + 267} d={convertFeetToPixels(1.75)} label={"mountain gold"}/>
+              </g>
+              <g fill={"#E9CD2B"}>
+                <Circle cx={130} cy={150 + 267} d={convertFeetToPixels(1.75)} label={"englemann daisy"}/>
+                <Circle cx={130} cy={190 + 267} d={convertFeetToPixels(1.75)} label={"englemann daisy"}/>
+                {/* <Circle cx={180} cy={190 + 267} d={convertFeetToPixels(1.75)} label={"englemann daisy"}/> */}
               </g>
 
               <g fill={"#ffffff"}>
@@ -174,10 +176,10 @@ function App() {
                 <Circle cx={620} cy={180 + 267} d={convertFeetToPixels(1.25)} label={"Penstemon"}/>
               </g>
 
-              <g fill={"#b2305b"}>
+              <g fill={"#CA656A"}>
                 {/*https://www.highcountrygardens.com/product/perennial-plants/centranthus-ruber-coccineus*/}
-                <Circle cx={280} cy={300 + 267} d={convertFeetToPixels(2.5)} label={"Valerian"}/>
-                <Circle cx={280} cy={400 + 267} d={convertFeetToPixels(2.5)} label={"Valerian"}/>
+                <Circle cx={280} cy={300 + 267} d={convertFeetToPixels(1.75)} label={"Agastache rupestris"}/>
+                <Circle cx={280} cy={400 + 267} d={convertFeetToPixels(1.75)} label={"Agastache rupestris"}/>
               </g>
 
               <g fill={"#fffb00"}>
@@ -195,18 +197,14 @@ function App() {
                 <Circle cx={260} cy={215 + 267} d={convertFeetToPixels(4)} label={"russian sage"}/>
                 <Circle cx={210} cy={350 + 267} d={convertFeetToPixels(4)} label={"russian sage"}/>
                 <Circle cx={260} cy={480 + 267} d={convertFeetToPixels(4)} label={"russian sage"}/>
-                <Circle cx={620} cy={105 + 267} d={convertFeetToPixels(4)} label={"russian sage"}/>
               </g>
 
               <g fill={"#ffffff"}>
                 <Circle cx={700} cy={285 + 267} d={10} label={""}/>
               </g>
 
-              <g fill={"#bea4e2"}>
-                {/*https://www.highcountrygardens.com/product/perennial-plants/echinops-banaticus-blue-glow*/}
-                <Circle cx={290} cy={350 + 267} d={convertFeetToPixels(1.5)} label={"echinops"}/>
-                {/*<Circle cx={200} cy={430 + 267} d={convertFeetToPixels(1.5)} label={"echinops"}/>*/}
-                {/*<Circle cx={200} cy={270 + 267} d={convertFeetToPixels(1.5)} label={"echinops"}/>*/}
+              <g fill={"#E30E68"}>
+                <Circle cx={290} cy={350 + 267} d={convertFeetToPixels(2)} label={"peony"}/>
               </g>
 
               <g fill={"#de5abf"}>
@@ -233,7 +231,7 @@ function App() {
               <g fill={"#d9bec9"}>
                 {/* 24" tall */}
                 {/*https://www.highcountrygardens.com/product/perennial-plants/aster-oblongifolius-raydons-favorite*/}
-                <Circle cx={335} cy={130 + 267} d={convertFeetToPixels(2)} label={"Asters"}/>
+                {/* <Circle cx={335} cy={130 + 267} d={convertFeetToPixels(2)} label={"Asters"}/>
                 <Circle cx={335} cy={180 + 267} d={convertFeetToPixels(2)} label={"Asters"}/>
                 <Circle cx={380} cy={160 + 267} d={convertFeetToPixels(2)} label={"Asters"}/>
                 <Circle cx={380} cy={310 + 267} d={convertFeetToPixels(2)} label={"Asters"}/>
@@ -241,29 +239,67 @@ function App() {
                 <Circle cx={380} cy={360 + 267} d={convertFeetToPixels(2)} label={"Asters"}/>
                 <Circle cx={380} cy={520 + 267} d={convertFeetToPixels(2)} label={"Asters"}/>
                 <Circle cx={330} cy={495 + 267} d={convertFeetToPixels(2)} label={"Asters"}/>
-                <Circle cx={335} cy={550 + 267} d={convertFeetToPixels(2)} label={"Asters"}/>
+                <Circle cx={335} cy={550 + 267} d={convertFeetToPixels(2)} label={"Asters"}/> */}
+              </g>
+              <g fill={"#A96257"}>
+                <Circle cx={580} cy={310} d={convertFeetToPixels(1.75)}
+                        label={"blonde ambition"}/>
+                <Circle cx={540} cy={310} d={convertFeetToPixels(1.75)}
+                        label={"blonde ambition"}/>
+                <Circle cx={580} cy={280} d={convertFeetToPixels(1.75)}
+                        label={"blonde ambition"}/>
+                <Circle cx={540} cy={280} d={convertFeetToPixels(1.75)}
+                        label={"blonde ambition"}/>
+                <Circle cx={580} cy={240} d={convertFeetToPixels(1.75)}
+                        label={"blonde ambition"}/>
+                <Circle cx={540} cy={240} d={convertFeetToPixels(1.75)}
+                        label={"blonde ambition"}/>
+                <Circle cx={580} cy={210} d={convertFeetToPixels(1.75)}
+                        label={"blonde ambition"}/>
+                <Circle cx={540} cy={210} d={convertFeetToPixels(1.75)}
+                        label={"blonde ambition"}/>
+                <Circle cx={580} cy={180} d={convertFeetToPixels(1.75)}
+                        label={"blonde ambition"}/>
+                <Circle cx={540} cy={180} d={convertFeetToPixels(1.75)}
+                        label={"blonde ambition"}/>
+                <Circle cx={580} cy={150} d={convertFeetToPixels(1.75)}
+                        label={"blonde ambition"}/>
+                <Circle cx={540} cy={150} d={convertFeetToPixels(1.75)}
+                        label={"blonde ambition"}/>
+              </g>
+              <g fill={"#CEBC8B"}>
+                <Circle cx={190} cy={530} d={convertFeetToPixels(3)}
+                        label={"blonde ambition"}/>
+                <Circle cx={190} cy={550 + 160} d={convertFeetToPixels(3)}
+                        label={"blonde ambition"}/>
+                <Circle cx={380} cy={550 + 230} d={convertFeetToPixels(3)}
+                        label={"blonde ambition"}/>
+                <Circle cx={320} cy={550 + 230} d={convertFeetToPixels(3)}
+                        label={"blonde ambition"}/>
+                <Circle cx={380} cy={550 + 170} d={convertFeetToPixels(3)}
+                        label={"blonde ambition"}/>
+                <Circle cx={320} cy={550 + 170} d={convertFeetToPixels(3)}
+                        label={"blonde ambition"}/>
+                <Circle cx={380} cy={550 + 100} d={convertFeetToPixels(3)}
+                        label={"blonde ambition"}/>
+                <Circle cx={320} cy={550 + 100} d={convertFeetToPixels(3)}
+                        label={"blonde ambition"}/>
+                <Circle cx={380} cy={550 + 30} d={convertFeetToPixels(3)}
+                        label={"blonde ambition"}/>
               </g>
               <g fill={"#e8dbaa"}>
                 {/*https://www.provenwinners.com/plants/nassella-formerly-stipa/mexican-feather-grass-nassella-formerly-stipa-tenuissima*/}
-                <Circle cx={330} cy={280 + 267} d={convertFeetToPixels(2)}
+                {/* <Circle cx={330} cy={280 + 267} d={convertFeetToPixels(2)}
+                        label={"Mexican Feather Grass"}/> */}
+                <Circle cx={170} cy={550 + 220} d={convertFeetToPixels(2)}
                         label={"Mexican Feather Grass"}/>
-                <Circle cx={330} cy={390 + 267} d={convertFeetToPixels(2)}
-                        label={"Mexican Feather Grass"}/>
-                <Circle cx={190} cy={140 + 267} d={convertFeetToPixels(2)}
-                        label={"Mexican Feather Grass"}/>
-                <Circle cx={240} cy={140 + 267} d={convertFeetToPixels(2)}
-                        label={"Mexican Feather Grass"}/>
-                <Circle cx={290} cy={140 + 267} d={convertFeetToPixels(2)}
+                <Circle cx={210} cy={550 + 220} d={convertFeetToPixels(2)}
                         label={"Mexican Feather Grass"}/>
                 <Circle cx={190} cy={550 + 267} d={convertFeetToPixels(2)}
                         label={"Mexican Feather Grass"}/>
                 <Circle cx={240} cy={550 + 267} d={convertFeetToPixels(2)}
                         label={"Mexican Feather Grass"}/>
                 <Circle cx={290} cy={550 + 267} d={convertFeetToPixels(2)}
-                        label={"Mexican Feather Grass"}/>
-                <Circle cx={190} cy={430 + 267} d={convertFeetToPixels(2)}
-                        label={"Mexican Feather Grass"}/>
-                <Circle cx={190} cy={270 + 267} d={convertFeetToPixels(2)}
                         label={"Mexican Feather Grass"}/>
               </g>
 

@@ -16,15 +16,14 @@ export default function Legend () {
       <h2 style={{textAlign: "center"}}>Legend</h2>
       <ul style={{fontSize: "smaller"}}>
         <li>
-          <a href={"https://www.highcountrygardens.com/product/perennial-plants/achillea-moonshine"}>
-            Yarrow
+          <a href={"https://coloradohardyplants.com/product/alyssum-montanum-mountain-gold-creeping-basket-gold/"}>
+            Alyssum Basket Gold
           </a>
           <p>
             <i>
-              * 18" tall x 24" wide <br/>
+              * 6" tall x 18" wide <br/>
               * blooms all summer<br/>
-              * $10.39 each<br/>
-              * cut back in mid spring
+              * cut back after spring if needed
             </i>
           </p>
         </li>
@@ -42,13 +41,13 @@ export default function Legend () {
           </p>
         </li>
         <li>
-          <a href={"https://www.highcountrygardens.com/product/perennial-plants/centranthus-ruber-coccineus"}>
-            Valerian - Red Valerian
+          <a href={"https://www.highcountrygardens.com/products/perennial-agastache-rupestris?variant=50617585598757"}>
+            Agastache rupestris
           </a>
           <p>
-            <i>* 36" tall x 30" wide <br/>
+            <i>* 36" tall x 18" wide <br/>
               * late spring and blooms all summer<br/>
-              * $10.39 each</i>
+              </i>
           </p>
         </li>
         <li>
